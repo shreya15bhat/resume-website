@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Shreya Dayanand Bhat</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="contact">
+<div style="background: #1d1e20; color: #f3f4f6; font-family: system-ui, sans-serif; min-height: 100vh">
+<div style="background: #0f1a2e">
+<nav style="display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 28px; padding: 24px 48px">
+<a href="index.html" style="color: #a8b3c7">Home</a>
+<a href="biodata.html" style="color: #a8b3c7">Bio-data</a>
+<a href="resume.html" style="color: #a8b3c7">Resume</a>
+<a href="projects.html" style="color: #a8b3c7">Projects</a>
+<a href="contact.html" style="color: #5eead4">Contact</a>
+<a href="assets/ShreyaBhat_Resume.pdf" download style="background: #14b8a6; color: #04211e; padding: 12px 22px; border-radius: 10px">Download CV</a>
+</nav>
+<h1 style="max-width: 900px; margin: 0 auto; padding: 32px 48px 48px; font-size: 44px">Let's connect</h1>
+</div>
+<div style="max-width: 900px; margin: 0 auto; padding: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px">
+<div style="line-height: 2.2">
+<div><a href="mailto:shreyadbbhat2006@gmail.com">shreyadbbhat2006@gmail.com</a></div>
+<div><a href="https://www.linkedin.com/in/shreya-bhat-2b86b3365/">LinkedIn</a></div>
+<div><a href="https://github.com/shreya15bhat">GitHub</a></div>
+</div>
+<form id="contactForm" novalidate style="display: flex; flex-direction: column; gap: 16px">
+<label>Your name<input type="text" id="name"></label>
+<label>Your email<input type="email" id="email"></label>
+<label>Message<textarea id="message" rows="5"></textarea></label>
+<button type="submit" style="background: #14b8a6; color: #04211e; border: 0; border-radius: 10px; padding: 15px; font: inherit; cursor: pointer">Send message</button>
+<div id="status" role="status" style="color: #5eead4; min-height: 24px"></div>
+</form>
+</div>
+</div>
+<script src="js/jquery.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

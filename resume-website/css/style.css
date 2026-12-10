@@ -1,0 +1,11 @@
+body{margin:0}
+a{color:#5eead4;text-decoration:none}a:hover{color:#99f6e4}
+.skill{transition:transform .2s}.skill:hover{transform:translateY(-4px)}
+.index .card{transition:transform .2s}.card:hover{transform:translateY(-6px)}
+.biodata th,.biodata td{text-align:left;vertical-align:top;padding:18px 22px;border-bottom:1px solid #35373b;line-height:1.5}
+.biodata th{color:#a1a1aa;font-weight:500;width:30%}
+.resume h2{margin:0 0 16px;font-size:22px;color:#5eead4;border-bottom:1px solid #35373b;padding-bottom:10px}
+.resume p,.resume li{line-height:1.7;color:#d4d4d8}
+.projects li{line-height:1.6;color:#d4d4d8;margin-bottom:10px}
+.contact label{display:flex;flex-direction:column;gap:8px;color:#a1a1aa}
+.contact input,.contact textarea{background:#242629;border:1px solid #4b4e55;border-radius:10px;padding:14px;color:#f3f4f6;font:inherit}
